@@ -1,0 +1,11 @@
+# Quy ước cho dự án starter-booking-app
+- Thêm tab "Lịch theo phòng" vào `.app-nav`; giữ nguyên 3 màn cũ (Phòng họp, Đặt phòng, Lịch của tôi) hoạt động bình thường.
+- Màn "Lịch theo phòng" cho chọn một phòng (mặc định chọn phòng đầu tiên sau khi tải) và cập nhật lịch ngay khi đổi phòng.
+- Chỉ hiển thị lịch chưa hủy của phòng đang chọn, xếp tăng dần theo ngày rồi giờ bắt đầu.
+- Mỗi thẻ lịch hiển thị đủ: người đặt (`owner`), ngày giờ (`Thứ X, DD/MM · HH:mm–HH:mm`) và nội dung (`title`).
+- Màn "Lịch theo phòng" chỉ để xem: không có nút hay form đặt phòng, đổi giờ, hủy lịch (kể cả lúc trống).
+- Khi phòng đang chọn chưa có lịch hợp lệ, hiển thị thông báo rõ ràng trong khối `.empty-state`.
+- Dùng chung `formatDate` (tách từ `MyBookings.jsx`) và class trong `src/styles.css`; không cài thêm thư viện ngoài.
+- Khi đang tải hiển thị `.status-text`; khi API lỗi hiển thị `.error-text` thay vì trắng trang.
+- Nếu thêm lọc `?roomId=` ở `server/index.js`, giữ nguyên hành vi API cũ và không đổi schema `server/db.js`.
+- Chạy `npm run build` không lỗi sau khi hoàn tất chỉnh sửa.
